@@ -1,0 +1,16 @@
+/* Cloud Computing dashboard theme — dark navy and electric cyan. Data Science keeps its original paper theme. */
+body.dashboard-page{--paper:#071827;--card:#10283a;--card2:#17384d;--ink:#e9f7ff;--muted:#9bb8c8;--line:#28506a;--forest:#00b8c8;--terra:#6be0d4;--gold:#245a76;background:#071827;background-image:radial-gradient(#6be0d411 1px,transparent 1px);background-size:24px 24px;color:var(--ink)}
+body.dashboard-page .sidebar{background:#0b2032;border-bottom:1px solid #28506a;box-shadow:0 8px 24px #0003}
+body.dashboard-page .side-brand small,body.dashboard-page .welcome-tag,body.dashboard-page .resource-card b{color:#6be0d4}
+body.dashboard-page .nav-item{color:#c8e2ef}body.dashboard-page .nav-item:hover{background:#1c4055}body.dashboard-page .nav-item.active{background:#00a9bb;color:#04151e}
+body.dashboard-page .logout-link{border-color:#28506a}body.dashboard-page .top-profile,body.dashboard-page .stat-card,body.dashboard-page .resource-card,body.dashboard-page .assistant-card,body.dashboard-page .details-card,body.dashboard-page .id-card{background-color:#10283a;border-color:#28506a;box-shadow:0 12px 28px #0003}
+body.dashboard-page .hero-text h1 span,body.dashboard-page .stat-card strong{color:#54dbe3;background:none}
+body.dashboard-page .hero-orbit{border-color:#00b8c866}body.dashboard-page .orbit-two{border-color:#6be0d477}
+body.dashboard-page .hero-photo{border-color:#00b8c8;box-shadow:7px 7px 0 #14556b;background:#17384d;color:#6be0d4}
+body.dashboard-page .float-chip{background:#153f53;border-color:#3a8294;color:#dffaff}body.dashboard-page .chip-two{background:#174d50}
+body.dashboard-page .btn-primary{background:#00a9bb;border-color:#00a9bb;color:#04151e}body.dashboard-page .btn-dark{background:#d9f7ff;color:#092032;border-color:#d9f7ff}
+body.dashboard-page .module-card{--c:#087f91}body.dashboard-page .module-card:nth-child(5n+2){--c:#155b83}body.dashboard-page .module-card:nth-child(5n+3){--c:#247b75}body.dashboard-page .module-card:nth-child(5n+4){--c:#315b91}body.dashboard-page .module-card:nth-child(5n+5){--c:#36506d}
+body.dashboard-page .assistant-icon,body.dashboard-page .resource-card>span{background:#17384d;border-color:#28506a}body.dashboard-page #aiQuestion{background:#081d2d;border-color:#39708a;color:#e9f7ff}body.dashboard-page .ai-chip{background:#15364a;border-color:#285b70;color:#d9f7ff}body.dashboard-page .ai-chip:hover{background:#00a9bb;color:#04151e}
+body.dashboard-page .id-top{background:#087f91}body.dashboard-page .id-photo{background:#17384d;color:#6be0d4;border-color:#28506a;box-shadow:5px 5px 0 #155b83}body.dashboard-page .id-foot{background:#04121e}body.dashboard-page .id-foot a{color:#6be0d4}
+body.dashboard-page .page-heading{border-color:#28506a}body.dashboard-page .footer{border-color:#28506a}body.dashboard-page .theme-toggle{background:#10283a;color:#e9f7ff;border-color:#28506a}
+@media(max-width:980px){body.dashboard-page .sidebar{background:#0b2032}}
