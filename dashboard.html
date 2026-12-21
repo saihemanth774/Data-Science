@@ -32,8 +32,6 @@
         <button class="nav-item active" data-section="home" onclick="showSection('home', this)"><i>🏠</i> Home</button>
         <button class="nav-item" data-section="modules" onclick="showSection('modules', this)"><i>📚</i> Modules</button>
         <button class="nav-item" data-section="labs" onclick="showSection('labs', this)"><i>🧪</i> Lab Assignments</button>
-        <button class="nav-item" data-section="cloud" onclick="showSection('cloud', this)"><i>☁️</i> Cloud Computing (CC)</button>
-        <button class="nav-item" data-section="hackathons" onclick="showSection('hackathons', this)"><i>🏆</i> Hackathons</button>
         <button class="nav-item" data-section="tools" onclick="showSection('tools', this)"><i>🛠️</i> Tools</button>
         <button class="nav-item" data-section="ai" onclick="showSection('ai', this)"><i>🤖</i> AI Model</button>
         <button class="nav-item" data-section="profile" onclick="showSection('profile', this)"><i>🪪</i> My Profile</button>
@@ -100,74 +98,6 @@
                 <p>Each lab opens the coding editor with starter code. It runs in your browser.</p>
             </div>
             <div class="resource-grid" id="labGrid"></div>
-        </section>
-
-        <!-- ============ CLOUD COMPUTING ============ -->
-        <section class="page-section" id="cloud">
-            <div class="page-heading">
-                <h1>Cloud Computing (CC)</h1>
-                <p>Learn cloud fundamentals, deployment models, services and hands-on platforms.</p>
-            </div>
-            <div class="section-title"><div><h2>Core concepts</h2><p>Start with the foundations of cloud computing.</p></div></div>
-            <div class="resource-grid">
-                <a class="resource-card" href="https://aws.amazon.com/what-is-cloud-computing/" target="_blank" rel="noopener">
-                    <span>☁️</span><h3>Cloud Computing Basics</h3><p>Understand on-demand computing, scalability, elasticity and pay-as-you-go services.</p><b>Learn basics ↗</b>
-                </a>
-                <a class="resource-card" href="https://aws.amazon.com/types-of-cloud-computing/" target="_blank" rel="noopener">
-                    <span>🏗️</span><h3>Cloud Deployment Models</h3><p>Compare public, private, hybrid and community cloud environments.</p><b>Explore models ↗</b>
-                </a>
-                <a class="resource-card" href="https://aws.amazon.com/types-of-cloud-computing/" target="_blank" rel="noopener">
-                    <span>🧩</span><h3>IaaS, PaaS and SaaS</h3><p>Learn the differences between infrastructure, platform and software as a service.</p><b>Study service models ↗</b>
-                </a>
-                <a class="resource-card" href="https://www.redhat.com/en/topics/virtualization/what-is-virtualization" target="_blank" rel="noopener">
-                    <span>🖥️</span><h3>Virtualization</h3><p>Understand virtual machines, hypervisors and resource sharing.</p><b>Learn virtualization ↗</b>
-                </a>
-            </div>
-            <div class="section-title"><div><h2>Cloud platforms</h2><p>Official learning portals and documentation.</p></div></div>
-            <div class="resource-grid">
-                <a class="resource-card" href="https://aws.amazon.com/training/" target="_blank" rel="noopener">
-                    <span>🟠</span><h3>Amazon Web Services</h3><p>Explore AWS training, cloud services and beginner learning paths.</p><b>Open AWS Training ↗</b>
-                </a>
-                <a class="resource-card" href="https://learn.microsoft.com/en-us/training/azure/" target="_blank" rel="noopener">
-                    <span>🔷</span><h3>Microsoft Azure</h3><p>Learn Azure fundamentals through Microsoft Learn modules.</p><b>Open Azure Learn ↗</b>
-                </a>
-                <a class="resource-card" href="https://cloud.google.com/learn" target="_blank" rel="noopener">
-                    <span>🌐</span><h3>Google Cloud</h3><p>Explore cloud concepts, products and Google Cloud learning resources.</p><b>Open Google Cloud ↗</b>
-                </a>
-                <a class="resource-card" href="https://cloud.google.com/docs" target="_blank" rel="noopener">
-                    <span>📘</span><h3>Cloud Documentation</h3><p>Use official documentation to understand services and practical workflows.</p><b>Read documentation ↗</b>
-                </a>
-            </div>
-        </section>
-
-        <!-- ============ HACKATHONS ============ -->
-        <section class="page-section" id="hackathons">
-            <div class="page-heading">
-                <h1>Hackathons</h1>
-                <p>Discover competitions, build projects with a team and turn ideas into working prototypes.</p>
-            </div>
-            <div class="section-title"><div><h2>Find hackathons</h2><p>Use these platforms to discover opportunities and registration details.</p></div></div>
-            <div class="resource-grid">
-                <a class="resource-card" href="https://unstop.com/hackathons" target="_blank" rel="noopener">
-                    <span>🏅</span><h3>Unstop</h3><p>Find student hackathons, innovation challenges and technology competitions.</p><b>Explore hackathons ↗</b>
-                </a>
-                <a class="resource-card" href="https://devpost.com/hackathons" target="_blank" rel="noopener">
-                    <span>💡</span><h3>Devpost</h3><p>Discover online and in-person hackathons and explore submitted projects.</p><b>Browse events ↗</b>
-                </a>
-                <a class="resource-card" href="https://mlh.io/" target="_blank" rel="noopener">
-                    <span>🌍</span><h3>Major League Hacking</h3><p>Explore student hackathon events, community programmes and resources.</p><b>Visit MLH ↗</b>
-                </a>
-                <a class="resource-card" href="https://www.sih.gov.in/" target="_blank" rel="noopener">
-                    <span>🇮🇳</span><h3>Smart India Hackathon</h3><p>Check the official portal for national innovation challenges and updates.</p><b>Visit SIH ↗</b>
-                </a>
-            </div>
-            <div class="section-title"><div><h2>Hackathon preparation checklist</h2><p>A practical sequence to prepare before registration and submission.</p></div></div>
-            <div class="resource-grid">
-                <article class="resource-card"><span>1️⃣</span><h3>Choose a problem</h3><p>Understand the problem statement, target users and expected outcome.</p></article>
-                <article class="resource-card"><span>2️⃣</span><h3>Form your team</h3><p>Assign clear roles for development, design, research and presentation.</p></article>
-                <article class="resource-card"><span>3️⃣</span><h3>Build an MVP</h3><p>Create a small working prototype and focus on the core functionality.</p></article>
-                <article class="resource-card"><span>4️⃣</span><h3>Demo and submit</h3><p>Test the project, prepare a short pitch, document the work and submit before the deadline.</p></article>
-            </div>
         </section>
 
         <!-- ============ TOOLS ============ -->
