@@ -14,3 +14,146 @@ body.dashboard-page .assistant-icon,body.dashboard-page .resource-card>span{back
 body.dashboard-page .id-top{background:#087f91}body.dashboard-page .id-photo{background:#17384d;color:#6be0d4;border-color:#28506a;box-shadow:5px 5px 0 #155b83}body.dashboard-page .id-foot{background:#04121e}body.dashboard-page .id-foot a{color:#6be0d4}
 body.dashboard-page .page-heading{border-color:#28506a}body.dashboard-page .footer{border-color:#28506a}body.dashboard-page .theme-toggle{background:#10283a;color:#e9f7ff;border-color:#28506a}
 @media(max-width:980px){body.dashboard-page .sidebar{background:#0b2032}}
+
+
+/* ==========================================================
+   CLOUD COMPUTING — full-page animated sky
+   Separate from the Data Science Earth theme.
+   ========================================================== */
+body.cloud-dashboard{
+ --paper:#071b34;--card:rgba(12,39,68,.88);--card2:#153e65;
+ --ink:#edf7ff;--muted:#b0c9dc;--line:rgba(124,184,222,.24);
+ --forest:#45b9e8;--terra:#9ad9ff;--gold:#8d9fe8;
+ position:relative;isolation:isolate;min-height:100vh;overflow-x:hidden;
+ background:linear-gradient(145deg,#06162e 0%,#0a3155 48%,#174d77 100%)!important;
+ color:#edf7ff;
+}
+body.cloud-dashboard>.cloud-atmosphere{
+ position:fixed!important;inset:0!important;width:100vw;height:100vh;
+ display:block!important;visibility:visible!important;opacity:1!important;
+ overflow:hidden;pointer-events:none;z-index:0;
+ background:
+ radial-gradient(ellipse at 78% 15%,rgba(150,220,255,.23),transparent 34%),
+ radial-gradient(ellipse at 15% 80%,rgba(71,157,218,.2),transparent 42%),
+ linear-gradient(180deg,#061a35 0%,#0b3155 55%,#174c72 100%);
+}
+body.cloud-dashboard>.cloud-atmosphere:before{
+ content:"";position:absolute;inset:0;opacity:.22;
+ background-image:linear-gradient(rgba(166,216,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(166,216,255,.12) 1px,transparent 1px);
+ background-size:58px 58px;mask-image:linear-gradient(transparent,#000 20%,#000 75%,transparent);
+}
+body.cloud-dashboard .cloud-sun-glow{
+ position:absolute;width:65vw;height:65vw;max-width:850px;max-height:850px;
+ right:-12vw;top:-26vw;border-radius:50%;
+ background:radial-gradient(circle,rgba(111,198,255,.24),rgba(67,148,217,.1) 42%,transparent 70%);
+ filter:blur(18px);animation:cloudGlow 12s ease-in-out infinite alternate;
+}
+body.cloud-dashboard .cloud-bank{
+ position:absolute;left:0;width:220vw;height:260px;display:flex;align-items:center;
+ filter:blur(1px);will-change:transform;
+}
+body.cloud-dashboard .cloud-bank i{
+ position:absolute;display:block;border-radius:100px;
+ background:linear-gradient(180deg,rgba(238,250,255,.9),rgba(153,202,233,.42));
+ box-shadow:inset 0 9px 18px rgba(255,255,255,.35),0 16px 45px rgba(2,18,42,.1);
+}
+body.cloud-dashboard .cloud-bank i:before,body.cloud-dashboard .cloud-bank i:after{
+ content:"";position:absolute;border-radius:50%;
+ background:inherit;
+}
+body.cloud-dashboard .cloud-bank-back{top:5%;opacity:.23;transform:scale(1.12);animation:cloudDriftBack 100s linear infinite}
+body.cloud-dashboard .cloud-bank-back i:nth-child(1){width:300px;height:80px;left:3%;top:80px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(1):before{width:145px;height:145px;left:48px;top:-85px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(1):after{width:115px;height:115px;left:150px;top:-58px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(2){width:360px;height:92px;left:48%;top:155px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(2):before{width:165px;height:165px;left:65px;top:-100px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(2):after{width:130px;height:130px;left:190px;top:-70px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(3){width:280px;height:72px;left:88%;top:45px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(3):before{width:125px;height:125px;left:45px;top:-75px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(3):after{width:105px;height:105px;left:145px;top:-58px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(4){width:250px;height:68px;left:130%;top:175px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(4):before{width:120px;height:120px;left:45px;top:-72px}
+body.cloud-dashboard .cloud-bank-back i:nth-child(4):after{width:100px;height:100px;left:135px;top:-52px}
+body.cloud-dashboard .cloud-bank-mid{top:34%;opacity:.17;transform:scale(1.3);animation:cloudDriftMid 75s linear infinite}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(1){width:350px;height:95px;left:12%;top:75px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(1):before{width:170px;height:170px;left:55px;top:-105px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(1):after{width:140px;height:140px;left:185px;top:-76px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(2){width:300px;height:80px;left:65%;top:155px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(2):before{width:145px;height:145px;left:45px;top:-85px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(2):after{width:125px;height:125px;left:155px;top:-65px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(3){width:320px;height:85px;left:115%;top:45px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(3):before{width:150px;height:150px;left:50px;top:-92px}
+body.cloud-dashboard .cloud-bank-mid i:nth-child(3):after{width:130px;height:130px;left:175px;top:-70px}
+body.cloud-dashboard .cloud-bank-front{bottom:-90px;opacity:.1;transform:scale(1.45);animation:cloudDriftFront 125s linear infinite}
+body.cloud-dashboard .cloud-bank-front i:nth-child(1){width:430px;height:110px;left:20%;top:100px}
+body.cloud-dashboard .cloud-bank-front i:nth-child(1):before{width:190px;height:190px;left:65px;top:-115px}
+body.cloud-dashboard .cloud-bank-front i:nth-child(1):after{width:160px;height:160px;left:225px;top:-82px}
+body.cloud-dashboard .cloud-bank-front i:nth-child(2){width:400px;height:100px;left:95%;top:20px}
+body.cloud-dashboard .cloud-bank-front i:nth-child(2):before{width:180px;height:180px;left:60px;top:-110px}
+body.cloud-dashboard .cloud-bank-front i:nth-child(2):after{width:150px;height:150px;left:215px;top:-78px}
+body.cloud-dashboard .cloud-data-line{
+ position:absolute;height:1px;width:42vw;opacity:.24;
+ background:linear-gradient(90deg,transparent,#8fe4ff,transparent);
+ transform:rotate(-18deg);filter:drop-shadow(0 0 5px #7bdfff);
+}
+body.cloud-dashboard .line-one{top:28%;left:48%;animation:cloudLine 8s ease-in-out infinite}
+body.cloud-dashboard .line-two{top:69%;left:-8%;animation:cloudLine 11s ease-in-out infinite reverse}
+body.cloud-dashboard>.sidebar{position:sticky!important;z-index:30!important;background:rgba(5,23,43,.88)!important;backdrop-filter:blur(18px);border-color:rgba(133,198,237,.22)!important}
+body.cloud-dashboard>.main-content{position:relative;z-index:2;background:transparent!important}
+body.cloud-dashboard .content-area,body.cloud-dashboard .page-section{background:transparent!important}
+body.cloud-dashboard .topbar-title h2{color:#8edcff}
+body.cloud-dashboard .topbar-title p,body.cloud-dashboard .muted,body.cloud-dashboard .small-note{color:#b3ccdf}
+body.cloud-dashboard .hero-section{
+ position:relative;isolation:isolate;overflow:hidden;min-height:400px;
+ padding:48px 42px;border:1px solid rgba(135,207,246,.2);border-radius:24px;
+ background:linear-gradient(110deg,rgba(5,26,49,.88),rgba(12,61,96,.55))!important;
+ box-shadow:0 24px 65px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.08);
+ backdrop-filter:blur(5px);
+}
+body.cloud-dashboard .hero-text h1{color:#f1f9ff}
+body.cloud-dashboard .hero-text h1 span{color:#72d9f5;text-shadow:0 0 28px rgba(77,197,242,.18)}
+body.cloud-dashboard .hero-text p{color:#c0d7e8;line-height:1.8}
+body.cloud-dashboard .welcome-tag{color:#8be5ff}
+body.cloud-dashboard .hero-orbit{border-color:rgba(100,216,255,.42);border-style:solid}
+body.cloud-dashboard .orbit-two{border-color:rgba(162,207,255,.52)}
+body.cloud-dashboard .hero-photo{
+ width:210px;height:210px;border-radius:50%;border:1px solid rgba(146,226,255,.6);
+ background:radial-gradient(circle at 35% 30%,#2e739b,#0b2e50 72%);
+ box-shadow:0 0 55px rgba(65,183,237,.2),inset 0 0 35px rgba(160,229,255,.12);
+ color:#b7edff;
+}
+body.cloud-dashboard .float-chip{background:rgba(11,54,82,.88);border-color:#4a94b8;color:#e4f8ff}
+body.cloud-dashboard .stat-card,body.cloud-dashboard .resource-card,body.cloud-dashboard .assistant-card,body.cloud-dashboard .details-card,body.cloud-dashboard .id-card{
+ background:rgba(8,34,59,.84)!important;border-color:rgba(132,195,231,.22)!important;
+ box-shadow:0 14px 34px rgba(0,0,0,.2);backdrop-filter:blur(14px);
+}
+body.cloud-dashboard .resource-card:hover{border-color:rgba(101,216,255,.65)!important;box-shadow:0 16px 38px rgba(12,146,205,.16)}
+body.cloud-dashboard .stat-card strong{color:#83e1f6}
+body.cloud-dashboard .section-title h2,body.cloud-dashboard .page-heading h1,body.cloud-dashboard .assistant-card h2,body.cloud-dashboard .details-card h2{color:#eff9ff}
+body.cloud-dashboard .page-heading{border-color:rgba(133,198,237,.25)}
+body.cloud-dashboard .btn-primary{background:linear-gradient(110deg,#31b6e6,#83e1f6)!important;border-color:transparent!important;color:#06233a!important;box-shadow:0 9px 25px rgba(49,182,230,.2)}
+body.cloud-dashboard .btn-dark{background:#d9f3ff!important;color:#092a43!important;border-color:#d9f3ff!important}
+body.cloud-dashboard #aiQuestion{background:rgba(3,24,43,.9)!important;border-color:#39799d!important;color:#eff9ff!important}
+body.cloud-dashboard .ai-chip{background:rgba(14,57,83,.9)!important;border-color:#376b88!important;color:#dff7ff!important}
+body.cloud-dashboard .ai-chip:hover{background:#168bb5!important}
+body.cloud-dashboard .id-top{background:linear-gradient(110deg,#147ca5,#42c3e8)!important}
+body.cloud-dashboard .id-foot{background:#041729!important}
+body.cloud-dashboard .footer{border-color:rgba(133,198,237,.22)!important;color:#a9c7d9}
+@keyframes cloudDriftBack{from{transform:translateX(-28%)}to{transform:translateX(0)}}
+@keyframes cloudDriftMid{from{transform:translateX(0) scale(1.3)}to{transform:translateX(-28%) scale(1.3)}}
+@keyframes cloudDriftFront{from{transform:translateX(-20%) scale(1.45)}to{transform:translateX(0) scale(1.45)}}
+@keyframes cloudGlow{from{transform:translate3d(0,0,0) scale(.92);opacity:.7}to{transform:translate3d(-4vw,3vh,0) scale(1.08);opacity:1}}
+@keyframes cloudLine{0%,100%{opacity:.08;translate:0 0}50%{opacity:.32;translate:3vw -8px}}
+@media(max-width:850px){
+ body.cloud-dashboard .hero-section{padding:34px 24px;min-height:360px}
+ body.cloud-dashboard .hero-photo{width:175px;height:175px}
+ body.cloud-dashboard .cloud-bank{opacity:.12}
+}
+@media(max-width:600px){
+ body.cloud-dashboard .hero-section{grid-template-columns:1fr;padding:30px 20px;gap:10px}
+ body.cloud-dashboard .hero-art{min-height:250px}
+ body.cloud-dashboard .hero-photo{width:155px;height:155px}
+ body.cloud-dashboard>.cloud-atmosphere .cloud-bank{opacity:.1}
+}
+@media(prefers-reduced-motion:reduce){body.cloud-dashboard>.cloud-atmosphere *{animation:none!important}}
+@media print{body.cloud-dashboard>.cloud-atmosphere{display:none!important}}
