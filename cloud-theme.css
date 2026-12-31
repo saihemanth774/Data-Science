@@ -271,3 +271,51 @@ body.cloud-dashboard .theme-toggle{
  background:#21143e!important;color:#ffeaff!important;border-color:#bd65c8!important;
 }
 @media(prefers-reduced-motion:reduce){body.cloud-dashboard>.cloud-atmosphere *{animation:none!important}}
+
+
+/* GLASS UI FINISH — all Cloud Computing tabs; retain neon pink/purple sky */
+body.cloud-dashboard .sidebar,
+body.cloud-dashboard .topbar,
+body.cloud-dashboard .hero-section,
+body.cloud-dashboard .page-heading,
+body.cloud-dashboard .module-card,
+body.cloud-dashboard .resource-card,
+body.cloud-dashboard .stat-card,
+body.cloud-dashboard .assistant-card,
+body.cloud-dashboard .details-card,
+body.cloud-dashboard .id-card,
+body.cloud-dashboard .output-box,
+body.cloud-dashboard .section-panel{
+ background:linear-gradient(135deg,rgba(49,25,77,.48),rgba(17,14,48,.38))!important;
+ border:1px solid rgba(235,176,255,.3)!important;
+ box-shadow:0 12px 36px rgba(8,3,28,.2),inset 0 1px 0 rgba(255,255,255,.18)!important;
+ -webkit-backdrop-filter:blur(18px) saturate(150%)!important;
+ backdrop-filter:blur(18px) saturate(150%)!important;
+}
+body.cloud-dashboard .sidebar{background:rgba(17,10,43,.64)!important}
+body.cloud-dashboard .module-card:hover,
+body.cloud-dashboard .resource-card:hover{
+ background:linear-gradient(135deg,rgba(126,48,139,.5),rgba(34,22,70,.52))!important;
+ border-color:rgba(255,157,231,.72)!important;transform:translateY(-4px);
+}
+body.cloud-dashboard .nav-item,
+body.cloud-dashboard .btn,
+body.cloud-dashboard button{
+ -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important;
+}
+body.cloud-dashboard input,
+body.cloud-dashboard textarea,
+body.cloud-dashboard select,
+body.cloud-dashboard #aiQuestion{
+ background:rgba(18,12,43,.62)!important;color:#fff4ff!important;
+ border:1px solid rgba(220,151,245,.4)!important;
+ -webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important;
+}
+body.cloud-dashboard .page-section{background:transparent!important}
+body.cloud-dashboard .page-heading{background:rgba(27,14,54,.4)!important}
+body.cloud-dashboard .module-card h3,
+body.cloud-dashboard .resource-card h3,
+body.cloud-dashboard .section-title h2,
+body.cloud-dashboard .page-heading h1{color:#fff3ff!important}
+body.cloud-dashboard .module-card p,
+body.cloud-dashboard .resource-card p{color:#e2cce9!important}
