@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101713">
 <title>Sai Hemanth | Learning Hub</title>
 <link rel="stylesheet" href="index-style.css">
 <script src="theme.js"></script>
-
 </head>
 <body>
 <div class="landing">
@@ -14,48 +14,39 @@
     <div class="brand"><img class="logo-img" alt="Mohan Babu University logo"><div>Sai Hemanth <em>Learning Hub</em></div></div>
     <nav class="hub-links" aria-label="Main navigation">
       <a href="#home">Home</a>
-      <div class="hub-drop">
-        <button type="button" aria-haspopup="true">Subjects ▾</button>
-        <div class="hub-menu">
-          <a href="dashboard.html">Data Science</a>
-          <a href="cloud-computing.html">Cloud Computing</a>
-        </div>
-      </div>
-      <a href="#hackathons">Hackathons</a>
-      <a href="#projects">Projects</a>
-      <div class="hub-drop">
-        <button type="button" aria-haspopup="true">Skill Learn ▾</button>
-        <div class="hub-menu">
-          <a href="#hands-on">Hands-On</a>
-          <a href="#certifications">Certifications</a>
-        </div>
-      </div>
+      <div class="hub-drop"><button type="button" aria-haspopup="true">Subjects ▾</button><div class="hub-menu"><a href="dashboard.html">Data Science</a><a href="cloud-computing.html">Cloud Computing</a></div></div>
+      <a href="#hackathons">Hackathons</a><a href="#projects">Projects</a>
+      <div class="hub-drop"><button type="button" aria-haspopup="true">Skill Learn ▾</button><div class="hub-menu"><a href="#hands-on">Hands-On</a><a href="#certifications">Certifications</a></div></div>
       <a href="#careers">Careers</a>
     </nav>
   </header>
-
   <main>
     <section class="hub-hero" id="home">
-      <div>
+      <div class="hero-copy">
         <span class="eyebrow">MOHAN BABU UNIVERSITY · LEARNING HUB</span>
-        <h1>Learn. Build. <em>Grow.</em></h1>
-        <p class="intro">A single place to explore your subjects, practise technical skills, discover hackathons, showcase projects and prepare for your career.</p>
-        <ul class="shelf-tags">
-          <li>Data Science</li><li>Cloud Computing</li><li>Hackathons</li><li>Projects</li><li>Hands-on Learning</li><li>Certifications</li>
-        </ul>
+        <h1>Learn. Build.<br><em>Grow beyond.</em></h1>
+        <p class="intro">Your interactive space to explore subjects, sharpen technical skills, discover hackathons, build projects and take the next step toward your career.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#hackathons">Explore the hub <span>↗</span></a><a class="secondary-btn" href="dashboard.html">Open Data Science <span>→</span></a></div>
+        <ul class="shelf-tags"><li>Data Science</li><li>Cloud Computing</li><li>Hackathons</li><li>Projects</li><li>Hands-on Learning</li><li>Certifications</li></ul>
       </div>
-      <aside class="hub-panel">
-        <div class="lib-head">
-          <div class="profile-circle">SH<img class="photo-img" alt="Sai Hemanth profile picture"></div>
-          <div><small>STUDENT LEARNING SPACE</small><h2>Welcome, Sai Hemanth!</h2></div>
+      <div class="hero-visual" aria-label="Animated learning dashboard illustration">
+        <div class="visual-glow"></div><div class="orbit"></div><span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+        <div class="hub-panel">
+          <div class="mock-top"><span>✳ YOUR LEARNING OVERVIEW</span><span class="mock-dots"><i></i><i></i><i></i></span></div>
+          <div class="mock-content">
+            <div class="mock-card"><small>WEEKLY ACTIVITY</small><h3>Keep <span>growing.</span></h3><div class="mock-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="mock-card"><small>YOUR PLANNER</small><div class="calendar-head"><b>‹</b> July <b>›</b></div><div class="calendar-grid"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="active">10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div>
+          </div>
+          <div class="mock-bottom">
+            <div class="mock-card mini-stat"><span class="stat-icon">⌘</span><div><strong>Keep practising</strong><small>Build one skill at a time</small></div></div>
+            <div class="mock-card mini-stat"><span class="stat-icon">↗</span><div><strong>Make progress</strong><small>Learn · Create · Share</small></div></div>
+          </div>
+          <div class="progress-line"><i></i></div>
         </div>
-        <p>Choose a subject from the Subjects menu to enter its dedicated learning dashboard.</p>
-        <a href="dashboard.html" class="enter-btn">Enter Data Science <span>→</span></a>
-        <a href="cloud-computing.html" class="enter-btn" style="margin-top:10px">Enter Cloud Computing <span>→</span></a>
-      </aside>
+        <div class="float-chip chip-one"><b>✦</b> Learning in motion</div><div class="float-chip chip-two"><b>↗</b> Build your future</div><div class="float-chip chip-three"><b>75%</b> Keep it up</div>
+      </div>
     </section>
-
-    <section class="hub-section" id="hackathons">
+    <section class="hub-section reveal" id="hackathons">
       <h2>Hackathons</h2><p>Explore competitions, collaborate with a team and turn ideas into prototypes.</p>
       <div class="hub-cards">
         <a class="hub-card" href="https://unstop.com/hackathons" target="_blank" rel="noopener"><span>🏅</span><h3>Unstop</h3><p>Discover student hackathons and innovation challenges.</p></a>
@@ -63,19 +54,13 @@
         <a class="hub-card" href="https://mlh.io/" target="_blank" rel="noopener"><span>🌍</span><h3>Major League Hacking</h3><p>Explore student hackathon events and resources.</p></a>
       </div>
     </section>
-
-    <section class="hub-section" id="projects">
+    <section class="hub-section reveal" id="projects">
       <h2>Projects</h2><p>Use this space to organise and showcase academic, personal and team projects.</p>
       <div class="hub-cards"><article class="hub-card"><span>🧩</span><h3>Project Portfolio</h3><p>Project details and links can be added here.</p></article><article class="hub-card"><span>🚀</span><h3>New Ideas</h3><p>Keep track of ideas, problem statements and prototypes.</p></article></div>
     </section>
-
-    <section class="hub-section" id="hands-on">
-      <h2>Skill Learn · Hands-On</h2><p>Practical exercises and learning activities can be added here as you complete them.</p>
-    </section>
-    <section class="hub-section" id="certifications">
-      <h2>Skill Learn · Certifications</h2><p>Add your completed certifications, course links and credentials here.</p>
-    </section>
-    <section class="hub-section" id="careers">
+    <section class="hub-section reveal" id="hands-on"><h2>Skill Learn · Hands-On</h2><p>Practical exercises and learning activities can be added here as you complete them.</p></section>
+    <section class="hub-section reveal" id="certifications"><h2>Skill Learn · Certifications</h2><p>Add your completed certifications, course links and credentials here.</p></section>
+    <section class="hub-section reveal" id="careers">
       <h2>Careers</h2><p>Career preparation resources, internships and placement information can be added here.</p>
       <div class="hub-cards"><a class="hub-card" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener"><span>💼</span><h3>Internships & Jobs</h3><p>Explore opportunities on LinkedIn.</p></a><a class="hub-card" href="https://www.naukri.com/" target="_blank" rel="noopener"><span>📌</span><h3>Naukri</h3><p>Search for entry-level roles and internships.</p></a></div>
     </section>
@@ -86,6 +71,8 @@
 function useFirst(files,sel){(function t(n){if(n>=files.length)return;var p=new Image();p.onload=function(){document.querySelectorAll(sel).forEach(function(e){e.src=files[n]})};p.onerror=function(){t(n+1)};p.src=files[n]})(0)}
 useFirst(["images/image.jpg","images/image.jpeg","images/image.png","images/image.webp","images/swayam.jpg","images/swayam.png","images/photo.jpg","images/photo.png"],".photo-img");
 useFirst(["images/mbu-logo.png","images/mbu-logo.jpg","images/mbu.png","images/mbu.jpg","images/logo.png","images/logo.jpg","images/logo.jpeg","images/logo.webp","images/swayam-logo.png"],".logo-img");
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
 </script>
 </body>
 </html>
