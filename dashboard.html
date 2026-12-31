@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sai Hemanth | Digital Library Dashboard</title>
 <link rel="stylesheet" href="script.css">
+<link rel="stylesheet" href="ds-motion.css">
 <script src="theme.js"></script>
 </head>
 <body class="dashboard-page">
@@ -66,11 +67,21 @@
                     <p>Read your study modules, practice in the coding lab, and ask the AI assistant when you get stuck.</p>
                     <button class="btn btn-primary" onclick="showSection('modules', document.querySelector('[data-section=modules]'))">Open Modules</button>
                 </div>
-                <div class="hero-art">
-                    <div class="hero-orbit"></div><div class="hero-orbit orbit-two"></div>
-                    <div class="hero-photo">SH<img class="photo-img" alt="Sai Hemanth"></div>
-                    <span class="float-chip chip-one">Python</span>
-                    <span class="float-chip chip-two">ML</span>
+                <div class="hero-art ds-globe-scene" aria-label="Animated data science globe with floating data indicators">
+                    <div class="ds-globe-halo"></div>
+                    <div class="ds-globe-orbit ds-orbit-a"><i></i></div>
+                    <div class="ds-globe-orbit ds-orbit-b"><i></i></div>
+                    <div class="ds-globe">
+                        <div class="ds-globe-map"></div>
+                        <div class="ds-globe-grid"></div>
+                        <span class="ds-globe-pin pin-a"></span><span class="ds-globe-pin pin-b"></span><span class="ds-globe-pin pin-c"></span>
+                    </div>
+                    <div class="ds-data-card ds-card-top"><small>DATA SCIENCE</small><strong>Insights <b>↗</b></strong><span>From data to decisions</span></div>
+                    <div class="ds-data-card ds-card-bottom"><small>MODEL ACCURACY</small><strong>97.8%</strong><div class="ds-mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                    <span class="ds-float-label ds-label-python">⌘ Python</span>
+                    <span class="ds-float-label ds-label-ml">✦ Machine Learning</span>
+                    <span class="ds-float-label ds-label-ai">◉ AI & Analytics</span>
+                    <span class="ds-globe-star star-a">✦</span><span class="ds-globe-star star-b">✧</span>
                 </div>
             </div>
 
