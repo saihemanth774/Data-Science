@@ -600,3 +600,45 @@ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-global-glow{
  body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:before,
  body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:after{width:76vw!important;height:76vw!important;right:-8vw!important;top:65%!important}
 }
+
+
+/* Neural-network layer on the digital Earth: linked nodes, animated signal pulses */
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-atmosphere{
+ overflow:hidden!important;pointer-events:none!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-atmosphere:before{
+ content:""!important;position:absolute!important;inset:7%!important;border-radius:50%!important;
+ background-image:
+  radial-gradient(circle,rgba(210,250,255,.98) 0 2px,rgba(62,205,255,.7) 2.5px,transparent 5px),
+  radial-gradient(circle,rgba(102,224,255,.95) 0 1.5px,transparent 4px),
+  linear-gradient(28deg,transparent 49.5%,rgba(89,211,255,.48) 50%,transparent 50.6%),
+  linear-gradient(146deg,transparent 49.5%,rgba(89,211,255,.38) 50%,transparent 50.6%),
+  linear-gradient(82deg,transparent 49.6%,rgba(89,211,255,.3) 50%,transparent 50.5%);
+ background-size:112px 94px,77px 83px,150px 126px,170px 145px,190px 160px!important;
+ background-position:0 0,31px 22px,0 0,35px 17px,12px 41px!important;
+ opacity:.58!important;mix-blend-mode:screen!important;
+ animation:dsNeuralMeshDrift 18s linear infinite!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-atmosphere:after{
+ content:""!important;position:absolute!important;inset:8%!important;border-radius:50%!important;
+ background:
+  radial-gradient(circle at 22% 30%,rgba(215,252,255,.98) 0 2px,rgba(63,213,255,.4) 3px,transparent 9px),
+  radial-gradient(circle at 48% 22%,rgba(215,252,255,.95) 0 2px,rgba(63,213,255,.4) 3px,transparent 9px),
+  radial-gradient(circle at 72% 38%,rgba(215,252,255,.98) 0 2px,rgba(63,213,255,.4) 3px,transparent 9px),
+  radial-gradient(circle at 35% 66%,rgba(215,252,255,.95) 0 2px,rgba(63,213,255,.4) 3px,transparent 9px),
+  radial-gradient(circle at 68% 75%,rgba(215,252,255,.98) 0 2px,rgba(63,213,255,.4) 3px,transparent 9px);
+ opacity:.68!important;mix-blend-mode:screen!important;
+ animation:dsNeuralNodesPulse 3.2s ease-in-out infinite alternate!important;
+}
+@keyframes dsNeuralMeshDrift{
+ 0%{background-position:0 0,31px 22px,0 0,35px 17px,12px 41px;filter:hue-rotate(0deg)}
+ 100%{background-position:112px 94px,-46px 105px,150px 126px,-135px 162px,202px -119px;filter:hue-rotate(22deg)}
+}
+@keyframes dsNeuralNodesPulse{
+ 0%{opacity:.34;filter:brightness(.85)}
+ 100%{opacity:.9;filter:brightness(1.5)}
+}
+@media(prefers-reduced-motion:reduce){
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-atmosphere:before,
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-atmosphere:after{animation:none!important}
+}
