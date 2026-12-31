@@ -100,3 +100,37 @@ radial-gradient(ellipse 6% 9% at 53% 72%,#6acda8 0 60%,transparent 64%);filter:d
 @media(max-width:700px){.dashboard-page .hero-section{grid-template-columns:1fr;padding:32px 22px 26px;gap:0}.dashboard-page .hero-text h1{font-size:clamp(39px,10vw,58px)}.dashboard-page .hero-art.ds-globe-scene{min-height:330px;margin:0 0 4px}.dashboard-page .ds-globe{width:245px;height:245px;min-width:245px;min-height:245px}.dashboard-page .ds-globe-orbit{width:300px;height:125px}.dashboard-page .ds-globe-orbit.ds-orbit-b{width:320px;height:170px}.dashboard-page .ds-card-top{top:0;right:0}.dashboard-page .ds-card-bottom{left:0;bottom:0}.dashboard-page .ds-label-ml{right:-4px}.dashboard-page .ds-label-ai{left:18%}.dashboard-page .stats-grid.three{grid-template-columns:1fr}.dashboard-page .topbar-title h2{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.dashboard-page .ds-globe,.dashboard-page .ds-globe-map,.dashboard-page .ds-globe-grid,.dashboard-page .ds-globe-orbit,.dashboard-page .ds-data-card,.dashboard-page .ds-float-label,.dashboard-page .ds-globe-star,.dashboard-page .ds-globe-halo,.dashboard-page .ds-mini-bars i,.dashboard-page .page-section{animation:none!important;transition:none!important}}
 @media print{.dashboard-page .hero-art{display:none}}
+
+
+/* === GLOBAL LARGE EARTH BACKDROP: shared by every Data Science tab === */
+.dashboard-page{position:relative;isolation:isolate;background:#04172b!important;overflow-x:hidden}
+.dashboard-page>.ds-global-globe{position:fixed;z-index:0;pointer-events:none;inset:0;overflow:hidden;display:block}
+.dashboard-page>.ds-global-globe:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 77% 42%,rgba(0,139,202,.16),transparent 48%),linear-gradient(90deg,rgba(2,16,31,.42),rgba(2,16,31,.05) 65%,rgba(2,16,31,.22))}
+.dashboard-page>.ds-global-globe .ds-global-earth{position:absolute;width:min(69vw,850px);height:min(69vw,850px);min-width:560px;min-height:560px;right:-10vw;top:50%;transform:translateY(-50%);border-radius:50%;overflow:hidden;background:radial-gradient(circle at 29% 25%,#a5efff 0%,#39a9db 13%,#08669f 43%,#06315d 72%,#02152f 100%);box-shadow:inset -75px -25px 100px rgba(0,5,25,.88),inset 22px 15px 50px rgba(174,246,255,.42),0 0 100px rgba(0,170,230,.22);opacity:.48;animation:dsEarthSway 22s ease-in-out infinite}
+.dashboard-page>.ds-global-globe .ds-earth-texture{position:absolute;inset:-1%;border-radius:50%;background-image:url("https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57723/land_ocean_ice_2048.jpg");background-size:auto 100%;background-repeat:repeat-x;background-position:0 center;filter:saturate(1.25) contrast(1.08) brightness(.85);mix-blend-mode:screen;opacity:.88;animation:dsEarthRotate 42s linear infinite}
+.dashboard-page>.ds-global-globe .ds-earth-atmosphere{position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at 32% 27%,rgba(255,255,255,.2),transparent 26%),linear-gradient(100deg,transparent 45%,rgba(0,4,22,.78) 100%),radial-gradient(circle at 50% 50%,transparent 61%,rgba(64,211,255,.5) 68%,rgba(0,83,150,.1) 74%,transparent 78%);box-shadow:inset 0 0 42px rgba(76,219,255,.22)}
+.dashboard-page>.ds-global-globe .ds-earth-latitudes,.dashboard-page>.ds-global-globe .ds-earth-longitudes{position:absolute;inset:0;border-radius:50%;opacity:.18}
+.dashboard-page>.ds-global-globe .ds-earth-latitudes{background:repeating-linear-gradient(0deg,transparent 0 12%,rgba(139,232,255,.65) 12.1%,transparent 12.3% 24%)}
+.dashboard-page>.ds-global-globe .ds-earth-longitudes{background:repeating-linear-gradient(90deg,transparent 0 12%,rgba(139,232,255,.55) 12.1%,transparent 12.3% 24%);animation:dsEarthRotate 42s linear infinite}
+.dashboard-page>.ds-global-globe .ds-earth-node{position:absolute;width:9px;height:9px;border-radius:50%;background:#8ff7ff;border:2px solid #e5ffff;box-shadow:0 0 0 9px rgba(75,218,255,.12),0 0 24px #35dfff;animation:dsNodePulse 2.4s ease-in-out infinite}
+.dashboard-page>.ds-global-globe .node-one{top:34%;left:32%}.dashboard-page>.ds-global-globe .node-two{top:54%;left:64%;animation-delay:.8s}.dashboard-page>.ds-global-globe .node-three{top:68%;left:46%;animation-delay:1.5s}
+.dashboard-page>.ds-global-globe .ds-global-orbit{position:absolute;right:-7vw;top:50%;width:min(78vw,980px);height:min(32vw,400px);border:1px solid rgba(83,218,255,.2);border-radius:50%;transform:translateY(-50%) rotate(-24deg);animation:dsGlobalOrbit 32s linear infinite}
+.dashboard-page>.ds-global-globe .ds-global-orbit:after{content:"";position:absolute;top:12%;left:18%;width:10px;height:10px;border-radius:50%;background:#8cf6ff;box-shadow:0 0 20px #55eaff}
+.dashboard-page>.ds-global-globe .orbit-two{width:min(83vw,1050px);height:min(43vw,520px);transform:translateY(-50%) rotate(55deg);animation-duration:46s;animation-direction:reverse;border-color:rgba(83,178,255,.13)}
+.dashboard-page>.ds-global-globe .orbit-two:after{top:auto;bottom:9%;left:auto;right:17%;background:#5bbdff}
+.dashboard-page>.ds-global-globe .ds-global-glow{position:absolute;right:0;top:50%;width:min(90vw,1100px);height:min(90vw,1100px);transform:translate(12%,-50%);background:radial-gradient(circle,rgba(0,155,220,.12),transparent 68%);filter:blur(22px)}
+/* Keep the Earth behind the whole interface, not inside a small hero card. */
+.dashboard-page>.sidebar,.dashboard-page>.main-content{position:relative;z-index:2}
+.dashboard-page .main-content,.dashboard-page .content-area,.dashboard-page .page-section{background:transparent!important}
+.dashboard-page .hero-section{background:linear-gradient(100deg,rgba(3,24,46,.82),rgba(3,43,69,.48))!important;backdrop-filter:blur(2px)}
+.dashboard-page .hero-art.ds-globe-scene{display:none!important}
+.dashboard-page .page-heading,.dashboard-page .section-title{position:relative;z-index:1}
+.dashboard-page .module-card,.dashboard-page .resource-card,.dashboard-page .assistant-card,.dashboard-page .details-card,.dashboard-page .stat-card,.dashboard-page .id-card{backdrop-filter:blur(12px)}
+@keyframes dsEarthRotate{from{background-position:0 center}to{background-position:2048px center}}
+@keyframes dsEarthSway{0%,100%{translate:0 -50%;rotate:-2deg}50%{translate:-2% -51%;rotate:1deg}}
+@keyframes dsGlobalOrbit{from{rotate:0deg}to{rotate:360deg}}
+@keyframes dsNodePulse{0%,100%{box-shadow:0 0 0 5px rgba(75,218,255,.1),0 0 16px #35dfff}50%{box-shadow:0 0 0 12px rgba(75,218,255,.03),0 0 28px #35dfff}}
+@media(max-width:900px){.dashboard-page>.ds-global-globe .ds-global-earth{width:650px;height:650px;right:-310px;opacity:.32}.dashboard-page>.ds-global-globe .ds-global-orbit{right:-300px;width:760px;height:300px}.dashboard-page>.ds-global-globe .orbit-two{width:800px;height:390px}}
+@media(max-width:600px){.dashboard-page>.ds-global-globe .ds-global-earth{width:540px;height:540px;min-width:540px;min-height:540px;right:-330px;opacity:.25}.dashboard-page>.ds-global-globe .ds-global-orbit{right:-300px;width:600px;height:250px}.dashboard-page>.ds-global-globe .orbit-two{width:640px;height:310px}}
+@media(prefers-reduced-motion:reduce){.dashboard-page>.ds-global-globe *{animation:none!important}}
+@media print{.dashboard-page>.ds-global-globe{display:none!important}}
