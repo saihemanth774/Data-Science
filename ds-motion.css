@@ -532,3 +532,71 @@ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-global-orbit{disp
  body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:before,
  body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:after{animation:none!important}
 }
+
+
+/* REFINED DATA SCIENCE EARTH — visible continents, restrained size, true map spin */
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-global-earth{
+ width:min(43vw,620px)!important;height:min(43vw,620px)!important;
+ min-width:0!important;min-height:0!important;max-width:620px!important;max-height:620px!important;
+ right:2.5vw!important;left:auto!important;top:56%!important;
+ transform:translateY(-50%)!important;overflow:hidden!important;isolation:isolate!important;
+ border-radius:50%!important;clip-path:circle(50% at 50% 50%)!important;
+ background:radial-gradient(circle at 34% 27%,#1a83bd 0%,#07508b 43%,#032653 72%,#010d27 100%)!important;
+ box-shadow:inset -72px -22px 105px rgba(0,5,28,.86),inset 20px 12px 38px rgba(195,241,255,.22),0 0 0 1px rgba(125,222,255,.5),0 0 42px rgba(0,170,255,.28)!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-texture{
+ position:absolute!important;top:0!important;left:0!important;right:auto!important;bottom:0!important;
+ width:200%!important;height:100%!important;border-radius:0!important;
+ background-image:url("https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57723/land_ocean_ice_2048.jpg")!important;
+ background-size:50% 100%!important;background-position:0 50%!important;background-repeat:repeat-x!important;
+ image-rendering:pixelated!important;
+ filter:grayscale(.12) sepia(.12) hue-rotate(155deg) saturate(1.9) contrast(1.42) brightness(1.28)!important;
+ opacity:.94!important;mix-blend-mode:screen!important;
+ animation:dsEarthPixelSpin 30s linear infinite!important;will-change:transform!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-texture:before{
+ content:none!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-earth-texture:after{
+ content:""!important;position:absolute!important;inset:0!important;
+ background:
+  radial-gradient(ellipse at 28% 22%,rgba(220,250,255,.25),transparent 25%),
+  linear-gradient(100deg,transparent 35%,rgba(0,8,38,.12) 58%,rgba(0,5,28,.72) 100%),
+  radial-gradient(circle at 50% 50%,transparent 58%,rgba(82,211,255,.18) 72%,rgba(0,5,28,.28) 100%)!important;
+ pointer-events:none!important;mix-blend-mode:screen!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:before{
+ width:min(47vw,670px)!important;height:min(47vw,670px)!important;
+ right:1.2vw!important;top:56%!important;
+ background:
+  radial-gradient(circle,rgba(225,250,255,.9) 0 1px,transparent 2px) 0 0/47px 53px,
+  radial-gradient(circle,rgba(71,207,255,.8) 0 1.3px,transparent 2.4px) 15px 21px/73px 67px!important;
+ mask-image:radial-gradient(circle,transparent 46%,#000 51%,#000 68%,transparent 73%)!important;
+ animation:dsDataParticles 15s linear infinite!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:after{
+ width:min(47vw,670px)!important;height:min(47vw,670px)!important;
+ right:1.2vw!important;top:56%!important;
+ background:
+  linear-gradient(28deg,transparent 46%,rgba(70,221,255,.55) 49.5%,transparent 51%) 0 0/100% 100%,
+  linear-gradient(148deg,transparent 47%,rgba(130,180,255,.38) 49.5%,transparent 51%) 0 0/100% 100%!important;
+ animation:dsDataTrails 10s ease-in-out infinite alternate!important;
+}
+body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-global-glow{
+ right:0!important;top:56%!important;transform:translate(8%,-50%)!important;
+ width:min(48vw,680px)!important;height:min(48vw,680px)!important;opacity:.45!important;
+}
+@media(max-width:900px){
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-global-earth{
+  width:min(48vw,500px)!important;height:min(48vw,500px)!important;right:1vw!important;top:58%!important;
+ }
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:before,
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:after{width:52vw!important;height:52vw!important;top:58%!important}
+}
+@media(max-width:600px){
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe .ds-global-earth{
+  width:min(72vw,360px)!important;height:min(72vw,360px)!important;right:-8vw!important;top:65%!important;opacity:.48!important;
+ }
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:before,
+ body.dashboard-page:not(.cloud-dashboard)>.ds-global-globe:after{width:76vw!important;height:76vw!important;right:-8vw!important;top:65%!important}
+}
