@@ -222,3 +222,27 @@ body.dashboard-page:not(.cloud-dashboard) .section-title h2,
 body.dashboard-page:not(.cloud-dashboard) .page-heading h1{color:#f1fbff!important}
 body.dashboard-page:not(.cloud-dashboard) .module-card p,
 body.dashboard-page:not(.cloud-dashboard) .resource-card p{color:#c6e2f5!important}
+
+
+/* Clearly visible glass buttons across every Data Science tab */
+body.dashboard-page:not(.cloud-dashboard) .btn,
+body.dashboard-page:not(.cloud-dashboard) button.nav-item,
+body.dashboard-page:not(.cloud-dashboard) .top-profile,
+body.dashboard-page:not(.cloud-dashboard) .menu-btn,
+body.dashboard-page:not(.cloud-dashboard) .logout-link{
+ background:linear-gradient(135deg,rgba(83,171,220,.38),rgba(35,89,145,.28))!important;
+ color:#effaff!important;border:1px solid rgba(168,225,255,.4)!important;
+ box-shadow:0 7px 22px rgba(0,8,25,.2),inset 0 1px rgba(255,255,255,.2)!important;
+ -webkit-backdrop-filter:blur(16px) saturate(150%)!important;backdrop-filter:blur(16px) saturate(150%)!important;
+}
+body.dashboard-page:not(.cloud-dashboard) button.nav-item.active,
+body.dashboard-page:not(.cloud-dashboard) .btn-primary{
+ background:linear-gradient(135deg,rgba(89,202,255,.72),rgba(85,126,255,.58))!important;
+ border-color:rgba(194,241,255,.72)!important;color:#fff!important;
+}
+body.dashboard-page:not(.cloud-dashboard) button.nav-item:hover,
+body.dashboard-page:not(.cloud-dashboard) .top-profile:hover,
+body.dashboard-page:not(.cloud-dashboard) .btn:hover{
+ background:linear-gradient(135deg,rgba(100,206,255,.58),rgba(86,143,218,.42))!important;
+ border-color:rgba(205,245,255,.75)!important;
+}
