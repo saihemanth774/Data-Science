@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Computing Lab 1 | Document Viewer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fb;color:#172033}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;background:#14213d;color:#fff}
+header h1{font-size:18px;margin:0}
+header a{color:#fff;text-decoration:none;border:1px solid #ffffff70;padding:9px 13px;border-radius:8px}
+main{max-width:1200px;margin:22px auto;padding:0 16px}
+.viewer{height:calc(100vh - 112px);min-height:520px;background:#fff;border:1px solid #dbe2ec;border-radius:12px;overflow:hidden}
+iframe{width:100%;height:100%;border:0}
+.note{font-size:13px;color:#526078;margin:10px 2px}
+@media(max-width:600px){header{align-items:flex-start;flex-direction:column}.viewer{height:78vh;min-height:420px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Cloud Computing — Lab 1: Create a Virtual Machine using VirtualBox</h1>
+<a href="CC%20Lab%201.docx" target="_blank" rel="noopener">Download Word file</a>
+</header>
+<main>
+<div class="viewer">
+<iframe title="Cloud Computing Lab 1 document" src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fsaihemanth774.github.io%2FData-Science%2Fcclab%2FCC%2520Lab%25201.docx" allowfullscreen></iframe>
+</div>
+<p class="note">The document is displayed using Microsoft Office for the web. If it does not load, use “Download Word file” above.</p>
+</main>
+</body>
+</html>
