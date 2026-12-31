@@ -173,3 +173,52 @@ body.dashboard-page .hero-section{background:linear-gradient(100deg,rgba(3,24,46
 body.dashboard-page .page-heading{background:rgba(3,24,46,.22)!important}
 @media(max-width:900px){body.dashboard-page>.ds-global-globe .ds-global-earth{width:660px!important;height:660px!important;min-width:660px!important;min-height:660px!important;right:-270px!important;opacity:.56!important}}
 @media(max-width:600px){body.dashboard-page>.ds-global-globe .ds-global-earth{width:540px!important;height:540px!important;min-width:540px!important;min-height:540px!important;right:-300px!important;opacity:.42!important}}
+
+
+/* GLASS UI FINISH — all Data Science tabs; preserve the Earth backdrop */
+body.dashboard-page:not(.cloud-dashboard) .sidebar,
+body.dashboard-page:not(.cloud-dashboard) .topbar,
+body.dashboard-page:not(.cloud-dashboard) .hero-section,
+body.dashboard-page:not(.cloud-dashboard) .page-heading,
+body.dashboard-page:not(.cloud-dashboard) .module-card,
+body.dashboard-page:not(.cloud-dashboard) .resource-card,
+body.dashboard-page:not(.cloud-dashboard) .stat-card,
+body.dashboard-page:not(.cloud-dashboard) .assistant-card,
+body.dashboard-page:not(.cloud-dashboard) .details-card,
+body.dashboard-page:not(.cloud-dashboard) .id-card,
+body.dashboard-page:not(.cloud-dashboard) .output-box,
+body.dashboard-page:not(.cloud-dashboard) .section-panel{
+ background:linear-gradient(135deg,rgba(10,39,66,.48),rgba(8,25,49,.34))!important;
+ border:1px solid rgba(177,226,255,.28)!important;
+ box-shadow:0 12px 34px rgba(0,8,25,.18),inset 0 1px 0 rgba(225,247,255,.16)!important;
+ -webkit-backdrop-filter:blur(18px) saturate(145%)!important;
+ backdrop-filter:blur(18px) saturate(145%)!important;
+}
+body.dashboard-page:not(.cloud-dashboard) .sidebar{background:rgba(5,25,48,.62)!important}
+body.dashboard-page:not(.cloud-dashboard) .module-card:hover,
+body.dashboard-page:not(.cloud-dashboard) .resource-card:hover{
+ background:linear-gradient(135deg,rgba(25,93,132,.58),rgba(9,39,70,.48))!important;
+ border-color:rgba(129,224,255,.65)!important;
+ transform:translateY(-4px);
+}
+body.dashboard-page:not(.cloud-dashboard) .nav-item,
+body.dashboard-page:not(.cloud-dashboard) .btn,
+body.dashboard-page:not(.cloud-dashboard) button{
+ -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important;
+}
+body.dashboard-page:not(.cloud-dashboard) input,
+body.dashboard-page:not(.cloud-dashboard) textarea,
+body.dashboard-page:not(.cloud-dashboard) select,
+body.dashboard-page:not(.cloud-dashboard) #aiQuestion{
+ background:rgba(4,24,48,.58)!important;color:#effaff!important;
+ border:1px solid rgba(157,218,255,.38)!important;
+ -webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important;
+}
+body.dashboard-page:not(.cloud-dashboard) .page-section{background:transparent!important}
+body.dashboard-page:not(.cloud-dashboard) .page-heading{background:rgba(5,29,54,.36)!important}
+body.dashboard-page:not(.cloud-dashboard) .module-card h3,
+body.dashboard-page:not(.cloud-dashboard) .resource-card h3,
+body.dashboard-page:not(.cloud-dashboard) .section-title h2,
+body.dashboard-page:not(.cloud-dashboard) .page-heading h1{color:#f1fbff!important}
+body.dashboard-page:not(.cloud-dashboard) .module-card p,
+body.dashboard-page:not(.cloud-dashboard) .resource-card p{color:#c6e2f5!important}
